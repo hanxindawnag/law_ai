@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.dist/
+.build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+.env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large artifacts (do not commit)
+# datasets & processed files
+data/raw/
+data/processed/
+*.jsonl
+
+# checkpoints & logs
+runs/
+tf-logs/
+*.pt
+*.ckpt
+
+# Hugging Face model cache
+hf_models/
+hf/
+
+# archives
+*.zip
+*.tar
+*.tar.gz

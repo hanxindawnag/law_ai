@@ -1,0 +1,21 @@
+﻿run_dir: runs/mvp
+seed: 42
+
+data:
+  train_path: data/processed/cail2018/train.jsonl
+  dev_path: data/processed/cail2018/dev.jsonl
+  max_len: 256
+  max_charge_labels: 64
+  max_article_labels: 128
+
+model:
+  hf_model: bert-base-chinese
+  dropout: 0.1
+
+train:
+  epochs: 2
+  batch_size: 8
+  lr: 2.0e-5
+  weight_decay: 0.01
+  device: auto
+

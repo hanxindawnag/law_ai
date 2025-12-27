@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lawpilot"
+version = "0.0.1"
+description = "LawPilot-RAG: statute-aware multi-task legal prediction (research/assistive)"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "tqdm>=4.66",
+  "pyyaml>=6.0",
+  "torch>=2.2",
+  "transformers>=4.41",
+  "fastapi>=0.110",
+  "uvicorn>=0.30",
+  "pydantic>=2.6"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
